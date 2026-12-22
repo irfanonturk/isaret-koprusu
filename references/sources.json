@@ -1,0 +1,11 @@
+{
+  "title": "MEB Türk İşaret Dili Sözlüğü (2015)",
+  "url": "https://orgm.meb.gov.tr/icdep/content/upload/catalogs/turk-isaret-dili-sozlugu-20211219170540.pdf",
+  "catalog_url": "https://orgm.meb.gov.tr/icdep/z-kitaplar",
+  "rights": "Kaynak MEB'e aittir. Yerel başvuru belgesi; açık lisanslı eğitim veri seti değildir.",
+  "pdf_url": "/reference/dictionary.pdf",
+  "expert_verified": false,
+  "sha256": "2e5de259b51d2ca389b6a5e1813b38fc612415afc4db036a3de6fed606893153",
+  "bytes": 16981974,
+  "purpose": "Local reference reading only; not model training or redistribution"
+}
